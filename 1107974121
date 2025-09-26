@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Descubre Santander - Chicamocha, San Gil y Barichara</title>
+  <style>
+    :root{--accent:#1b6ca8;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;margin:0;color:#222}
+    header{background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.15)), url('https://colombia.travel/sites/default/files/styles/landscape_1280x720/public/2021-08/Chicamocha%20Canyon.jpg') center/cover no-repeat; color:white;padding:6rem 1rem 3rem}
+    .container{max-width:1100px;margin:0 auto;padding:1rem}
+    nav{display:flex;gap:1rem;align-items:center;justify-content:space-between}
+    .brand{font-weight:700;font-size:1.1rem}
+    .menu{display:flex;gap:.6rem}
+    .menu a{color:rgba(255,255,255,.95);text-decoration:none;padding:.4rem .6rem;border-radius:.4rem;background:rgba(0,0,0,.2)}
+    h1{font-size:2rem;margin:.5rem 0}
+    p.lead{max-width:700px}
+    section{padding:2.5rem 0;border-top:1px solid #eee}
+    .grid{display:grid;gap:1rem}
+    .cols-3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .card{background:white;border-radius:.6rem;padding:1rem;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:.5rem}
+    .btn{display:inline-block;padding:.6rem 1rem;border-radius:.5rem;background:var(--accent);color:white;text-decoration:none}
+    footer{background:#f7f7f7;padding:1.2rem 0;text-align:center;color:var(--muted);font-size:.95rem}
+    @media(min-width:800px){header{padding:7rem 1rem 4rem} h1{font-size:2.6rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">Descubre Santander</div>
+        <div class="menu">
+          <a href="#home">DESTINO</a>
+          <a href="#donde">DÓNDE IR</a>
+          <a href="#hacer">QUÉ HACER</a>
+          <a href="#consejos">CONSEJOS</a>
+        </div>
+      </nav>
+
+      <main style="margin-top:1.2rem">
+        <h1 id="home">Santander: aventura, paisajes y pueblo colonial</h1>
+        <p class="lead">Santander reúne uno de los cañones más impresionantes de Colombia (el Chicamocha), la capital del turismo de aventura (San Gil) y pueblos coloniales que parecen detenidos en el tiempo (Barichara). En este blog encontrarás qué ver, qué hacer y consejos prácticos para planear tu viaje.</p>
+        <p style="margin-top:1rem"><a class="btn" href="#donde">Explora lugares</a></p>
+      </main>
+    </div>
+  </header>
+
+  <section id="donde">
+    <div class="container">
+      <h2>DÓNDE IR — Lugares imperdibles</h2>
+      <div class="grid cols-3" style="margin-top:1rem">
+        <article class="card">
+          <img src="https://colombia.travel/sites/default/files/styles/landscape_1280x720/public/2021-08/Chicamocha%20Canyon.jpg" alt="Cañón del Chicamocha">
+          <h3>Cañón del Chicamocha</h3>
+          <p>Un cañón espectacular, más profundo que muchos otros en el mundo. Visita el Parque Nacional del Chicamocha (PANACHI) para ver miradores, teleférico y senderos con vistas increíbles.</p>
+        </article>
+
+        <article class="card">
+          <img src="https://trainsplanesandtuktuks.com/wp-content/uploads/2018/05/Barichara-Colombia-2-1024x683.jpg" alt="Barichara">
+          <h3>Barichara</h3>
+          <p>Una joya colonial: calles adoquinadas, fachadas blancas y tejados rojos. Pasea sin prisa, visita la Catedral y el Camino Real hacia Guane.</p>
+        </article>
+
+        <article class="card">
+          <img src="https://boutiquetravelexperts.com/wp-content/uploads/2024/01/San-Gil-Santander.jpg" alt="San Gil">
+          <h3>San Gil</h3>
+          <p>La capital de las actividades de aventura en Colombia. Desde aquí se organizan rafting, parapente, rápel y excursiones a cascadas cercanas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="hacer">
+    <div class="container">
+      <h2>QUÉ HACER — Actividades</h2>
+      <div class="grid cols-3" style="margin-top:1rem">
+        <div class="card">
+          <h3>Teleférico y miradores (Chicamocha)</h3>
+          <p>Sube en el teleférico para obtener vistas panorámicas del cañón. Ideal al amanecer o al atardecer para fotos memorables.</p>
+        </div>
+
+        <div class="card">
+          <h3>Rafting en el Río Fonce y Río Suarez</h3>
+          <p>Desde San Gil parten operadores que ofrecen tramos para principiantes hasta rápidos de mayor emoción. Verifica el nivel de dificultad antes de reservar.</p>
+        </div>
+
+        <div class="card">
+          <h3>Parapente y canopy</h3>
+          <p>Vuela sobre los valles cerca de San Gil o prueba canopy en estaciones seguras con guías certificados.</p>
+        </div>
+
+        <div class="card">
+          <h3>Caminar por Barichara</h3>
+          <p>Pasea por sus calles empedradas, visita talleres de artesanía y disfruta la gastronomía local: arepas santandereanas y dulces tradicionales.</p>
+        </div>
+
+        <div class="card">
+          <h3>Senderismo y miradores</h3>
+          <p>Hay rutas de trekking que atraviesan paisajes áridos y verdes, ideales para fotógrafos y amantes de la naturaleza.</p>
+        </div>
+
+        <div class="card">
+          <h3>Visitas culturales</h3>
+          <p>Museos locales, sitios arqueológicos y el patrimonio de los pueblos guaneños te acercan a la historia regional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="consejos">
+    <div class="container">
+      <h2>CONSEJOS DE VIAJE</h2>
+      <div style="display:grid;gap:.8rem;margin-top:1rem">
+        <div class="card">
+          <strong>Mejor época:</strong> Evita la temporada más lluviosa si quieres actividades al aire libre; muchos operadores funcionan todo el año pero la experiencia mejora en clima seco.
+        </div>
+
+        <div class="card">
+          <strong>Transporte:</strong> Bucaramanga es la puerta de entrada. Desde allí puedes tomar bus o tour a San Gil y al Parque Chicamocha.
+        </div>
+
+        <div class="card">
+          <strong>Seguridad y guías:</strong> Para deportes extremos elige operadores certificados, revisa reseñas y pregunta por equipos y seguros.
+        </div>
+
+        <div class="card">
+          <strong>Equipaje:</strong> Lleva calzado cómodo, protección solar, botella de agua reutilizable y algo de efectivo para pueblos pequeños.
+        </div>
+
+        <div class="card">
+          <strong>Respeto local:</strong> Barichara conserva su estilo colonial: cuida las fachadas, evita ruido en horas nocturnas y apoya la economía local consumiendo en artesanías y restaurantes.
+        </div>
+
+        <div class="card">
+          <strong>Salud:</strong> Si planeas actividades de alta intensidad, consulta con tu médico y contrata seguro de viaje que cubra deportes de aventura.
+        </div>
+      </div>
+
+      <p style="margin-top:1rem">¿Quieres que adapte este blog para imprimir, o que lo convierta en una versión en inglés? Hazmelo saber y lo preparo.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© 2025 Descubre Santander · Diseñado para inspirar tu próxima aventura</div>
+  </footer>
+</body>
+</html>
